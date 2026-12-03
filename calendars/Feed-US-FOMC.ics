@@ -9,8 +9,8 @@ X-WR-CALDESC:Every Federal Open Market Committee (FOMC) meeting cycle\, wit
  , and the minutes release three weeks later at 14:00 ET. SEP meetings are 
  marked on the rate-decision event rather than split into separate entries.
   Schedule from federalreserve.gov.
-REFRESH-INTERVAL;VALUE=DURATION:PT24H
-X-PUBLISHED-TTL:PT24H
+REFRESH-INTERVAL;VALUE=DURATION:PT86400S
+X-PUBLISHED-TTL:PT86400S
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.15cca2b4b7123b5c85521b728f989214@s
  martcalendars.ai
@@ -953,5 +953,27 @@ SUMMARY;LANGUAGE=en:FOMC Press Conference [CANCELLED]
 LOCATION;LANGUAGE=en:Federal Reserve Board\, Washington\, D.C.
 DESCRIPTION;LANGUAGE=en:FOMC Chair press conference.
 CATEGORIES:Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:campaign-link-cut-notice-2026@smartcalendars.ai
+DTSTAMP:20261119T172224Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SEQUENCE:1
+SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Cale
+ ndars app
+DESCRIPTION:This calendar’s subscription link stops updating after Decemb
+ er 31\, 2026. The calendar itself continues for free in the Smart Calendar
+ s app.\n\nDer Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 ni
+ cht mehr aktualisiert. Der Kalender selbst läuft kostenlos in der Smart C
+ alendars App weiter.\n\nLe lien d’abonnement de ce calendrier ne sera pl
+ us mis à jour après le 31 décembre 2026. Le calendrier lui-même contin
+ ue gratuitement dans l’app Smart Calendars.\n\nhttps://www.smartcalendar
+ s.ai/en/feeds?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-
+ cut-2026
+URL:https://www.smartcalendars.ai/en/feeds?utm_source=calendar_notice&utm_m
+ edium=ics&utm_campaign=link-cut-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,8 +10,8 @@ X-WR-CALDESC:Every European Central Bank Governing Council monetary-policy
  f macroeconomic projections are published alongside decisions in March\, J
  une\, September\, and December.\n\nAdded 9 events after checking for missi
  ng events. Coverage may still be incomplete.
-REFRESH-INTERVAL;VALUE=DURATION:PT24H
-X-PUBLISHED-TTL:PT24H
+REFRESH-INTERVAL;VALUE=DURATION:PT86400S
+X-PUBLISHED-TTL:PT86400S
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.d27a9efbd87566a10f5e2ca6f8b1cdd9@s
  martcalendars.ai
@@ -434,5 +434,27 @@ DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-10-27–28. Decision day: 2027-
  urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
 URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
 CATEGORIES:Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:campaign-link-cut-notice-2026@smartcalendars.ai
+DTSTAMP:20261123T213225Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SEQUENCE:1
+SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Cale
+ ndars app
+DESCRIPTION:This calendar’s subscription link stops updating after Decemb
+ er 31\, 2026. The calendar itself continues for free in the Smart Calendar
+ s app.\n\nDer Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 ni
+ cht mehr aktualisiert. Der Kalender selbst läuft kostenlos in der Smart C
+ alendars App weiter.\n\nLe lien d’abonnement de ce calendrier ne sera pl
+ us mis à jour après le 31 décembre 2026. Le calendrier lui-même contin
+ ue gratuitement dans l’app Smart Calendars.\n\nhttps://www.smartcalendar
+ s.ai/en/feeds?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-
+ cut-2026
+URL:https://www.smartcalendars.ai/en/feeds?utm_source=calendar_notice&utm_m
+ edium=ics&utm_campaign=link-cut-2026
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
