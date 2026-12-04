@@ -440,7 +440,7 @@ UID:campaign-link-cut-notice-2026@smartcalendars.ai
 DTSTAMP:20261123T213225Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SEQUENCE:1
+SEQUENCE:3
 SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Cale
  ndars app
 DESCRIPTION:This calendar’s subscription link stops updating after Decemb
@@ -450,10 +450,10 @@ DESCRIPTION:This calendar’s subscription link stops updating after Decemb
  alendars App weiter.\n\nLe lien d’abonnement de ce calendrier ne sera pl
  us mis à jour après le 31 décembre 2026. Le calendrier lui-même contin
  ue gratuitement dans l’app Smart Calendars.\n\nhttps://www.smartcalendar
- s.ai/en/feeds?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-
- cut-2026
-URL:https://www.smartcalendars.ai/en/feeds?utm_source=calendar_notice&utm_m
- edium=ics&utm_campaign=link-cut-2026
+ s.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cu
+ t-2026#calendar-link-ends
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=link-cut-2026#calendar-link-ends
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
