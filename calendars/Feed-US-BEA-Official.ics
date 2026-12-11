@@ -1119,6 +1119,15 @@ SEQUENCE:0
 DESCRIPTION:www.bea.gov
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Experimental Quarterly Consumer Spending by State
+DTSTART:20261218T150000Z
+DURATION:PT30M
+DTSTAMP:20261210T165317Z
+UID:946ffd8f-a5d2-4328-bced-4faa95d02519
+SEQUENCE:0
+DESCRIPTION:www.bea.gov
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:GDP (Third Estimate)\, Industries\, Corporate Profits\, State GDP\
  , and State Personal Income\, 3rd Quarter 2026
 DTSTART:20261223T133000Z
