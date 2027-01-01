@@ -8,14 +8,349 @@ X-WR-CALDESC:Every European Central Bank Governing Council monetary-policy
  meeting and accounts (minutes-equivalent) release. Monetary-policy decisio
  ns are timed at 14:15 CET with the press conference at 14:45 CET. ECB staf
  f macroeconomic projections are published alongside decisions in March\, J
- une\, September\, and December.\n\nAdded 9 events after checking for missi
- ng events. Coverage may still be incomplete.
-REFRESH-INTERVAL;VALUE=DURATION:PT18365S
-X-PUBLISHED-TTL:PT18365S
+ une\, September\, and December.
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270101@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270102@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270103@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270104@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270105@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270106@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270107@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270108@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270109@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270110@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270111@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270112@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270113@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270114@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.d27a9efbd87566a10f5e2ca6f8b1cdd9@s
  martcalendars.ai
-DTSTAMP:20261123T213225Z
+DTSTAMP:20270101T164121Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SEQUENCE:1
@@ -27,14 +362,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT9H
-UID:1795469545556-579329@smartcalendars.ai
-X-WR-ALARMUID:1795469545556-579329@smartcalendars.ai
+UID:1798821681103-986057@smartcalendars.ai
+X-WR-ALARMUID:1798821681103-986057@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.8915927b769ad90c7e0bcd4efad5f382@s
  martcalendars.ai
-DTSTAMP:20261123T213225Z
+DTSTAMP:20270101T164121Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SEQUENCE:0
@@ -47,126 +382,9 @@ DESCRIPTION;LANGUAGE=en:First day of the ECB Governing Council monetary pol
 CATEGORIES:Finance
 END:VEVENT
 BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.180f0bd666401de11a6f873b05fbbd4f@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Monetary Policy Accounts Release
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB monetary-policy accounts release.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT9H
-UID:1795469545557-544852@smartcalendars.ai
-X-WR-ALARMUID:1795469545557-544852@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.873e84a2d901fb7b34665644bc4838cb@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting (Day 1)
-LOCATION;LANGUAGE=en:Frankfurt\, Germany
-DESCRIPTION;LANGUAGE=en:First day of the ECB Governing Council monetary pol
- icy meeting.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.765cb5e5dc8eb45439b2d995bc75c92c@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Monetary Policy Accounts Release
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB monetary-policy accounts release.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT9H
-UID:1795469545557-465284@smartcalendars.ai
-X-WR-ALARMUID:1795469545557-465284@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.8393e6e55d3bd8945a8396f7a40df9fb@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Meeting (Day 1)
-LOCATION;LANGUAGE=en:Frankfurt\, Germany
-DESCRIPTION;LANGUAGE=en:First day of the ECB Governing Council monetary pol
- icy meeting\, including the release of ECB staff macroeconomic projections
- .
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.5d1eaf2655e86fd82b098446ffa602b8@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Monetary Policy Accounts Release
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB monetary-policy accounts release.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT9H
-UID:1795469545557-220504@smartcalendars.ai
-X-WR-ALARMUID:1795469545557-220504@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.56752647a16e209a07606938621b099c@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting Day 1
-LOCATION;LANGUAGE=en:Sonnemannstrasse 20\, 60314 Frankfurt am Main\, German
- y
-DESCRIPTION;LANGUAGE=en:First day of the Governing Council monetary policy 
- meeting.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.b46d58d1171756c7d85a3fece9934ac5@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270527
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Monetary Policy Accounts Release
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB monetary-policy accounts release.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT9H
-UID:1795469545557-32310@smartcalendars.ai
-X-WR-ALARMUID:1795469545557-32310@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.85968a246d6ccf6cd55fd1df7a63e1bb@s
  martcalendars.ai
-DTSTAMP:20261123T213225Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261126T123000Z
 SEQUENCE:0
 SUMMARY;LANGUAGE=en:Publication of the Account of the Governing Council Mon
@@ -180,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.12a47bc761c029dfdb46641cc6a8e051@s
  martcalendars.ai
-DTSTAMP:20261123T213225Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261217T131500Z
 SEQUENCE:0
 SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
@@ -194,7 +412,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.1c3dee18c12b771ad97a33a842f1c6d7@s
  martcalendars.ai
-DTSTAMP:20261123T213225Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261217T131500Z
 SEQUENCE:2
 SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Decision
@@ -206,14 +424,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1795469545558-943458@smartcalendars.ai
-X-WR-ALARMUID:1795469545558-943458@smartcalendars.ai
+UID:1798821681103-865927@smartcalendars.ai
+X-WR-ALARMUID:1798821681103-865927@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.f7d093dd6688c170652cbe0130237e9c@s
  martcalendars.ai
-DTSTAMP:20261123T213225Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261217T134500Z
 SEQUENCE:1
 SUMMARY;LANGUAGE=en:ECB Governing Council Press Conference
@@ -224,237 +442,8 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1795469545558-9535@smartcalendars.ai
-X-WR-ALARMUID:1795469545558-9535@smartcalendars.ai
+UID:1798821681103-788847@smartcalendars.ai
+X-WR-ALARMUID:1798821681103-788847@smartcalendars.ai
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.0826debc1c3464cc5793acb6b8bc2268@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270204T131500Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Decision
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB Governing Council monetary-policy decision.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1795469545558-794729@smartcalendars.ai
-X-WR-ALARMUID:1795469545558-794729@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.647f2ee17bb666123d6f7ed183f6a0a3@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270204T131500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-02-03–04. Decision day: 2027-
- 02-04. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.41f15ec08eaa0576c1cf3358216972cf@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270204T134500Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Governing Council Press Conference
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB Governing Council press conference.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1795469545558-439123@smartcalendars.ai
-X-WR-ALARMUID:1795469545558-439123@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.8d16a11e457026a448c023fcd76a1a6f@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270318T131500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-03-17–18. Decision day: 2027-
- 03-18. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.ed45ac6ee7b1ec7f5bc9cfd44c670972@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270318T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Decision
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB Governing Council monetary-policy decision. Inc
- ludes ECB staff macroeconomic projections.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1795469545559-205577@smartcalendars.ai
-X-WR-ALARMUID:1795469545559-205577@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.f175fbd62a520ee13e66aafb33d2766b@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270318T134500Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Governing Council Press Conference
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB Governing Council press conference.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1795469545559-550248@smartcalendars.ai
-X-WR-ALARMUID:1795469545559-550248@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.03330c84655b94d3d7479b61029630be@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270429T121500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-04-28–29. Decision day: 2027-
- 04-29. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.eac385035ce35661656274ee6d084dfc@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270429T121500Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Decision
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB Governing Council monetary-policy decision.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1795469545559-340209@smartcalendars.ai
-X-WR-ALARMUID:1795469545559-340209@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.ca1075af6ea41a13de874b46437ad161@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270429T124500Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:ECB Governing Council Press Conference
-LOCATION;LANGUAGE=en:Frankfurt am Main\, Germany
-DESCRIPTION;LANGUAGE=en:ECB Governing Council press conference.
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1795469545559-233088@smartcalendars.ai
-X-WR-ALARMUID:1795469545559-233088@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.1166b282adc3a7485167ae5a22894c9d@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270610T121500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-06-09–10. Decision day: 2027-
- 06-10. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.e160834183cd2044db42eb4575f2bd26@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270722T121500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-07-21–22. Decision day: 2027-
- 07-22. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.b344a24823f297ce86197bb35a93bb42@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20270909T121500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-09-08–09. Decision day: 2027-
- 09-09. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.465d8b2b81ced5823715e629f70cc29e@s
- martcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART:20271028T121500Z
-SEQUENCE:0
-SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
-LOCATION;LANGUAGE=en:Frankfurt
-DESCRIPTION;LANGUAGE=en:Meeting dates: 2027-10-27–28. Decision day: 2027-
- 10-28. Policy decision at 14:15 CET\; press conference at 14:45 CET.\n\nSo
- urce: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.bg.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:campaign-link-cut-notice-2026@smartcalendars.ai
-DTSTAMP:20261123T213225Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SEQUENCE:3
-SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Cale
- ndars app
-DESCRIPTION:This calendar’s subscription link stops updating after Decemb
- er 31\, 2026. The calendar itself continues for free in the Smart Calendar
- s app.\n\nDer Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 ni
- cht mehr aktualisiert. Der Kalender selbst läuft kostenlos in der Smart C
- alendars App weiter.\n\nLe lien d’abonnement de ce calendrier ne sera pl
- us mis à jour après le 31 décembre 2026. Le calendrier lui-même contin
- ue gratuitement dans l’app Smart Calendars.\n\nhttps://www.smartcalendar
- s.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cu
- t-2026#calendar-link-ends
-URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
- ium=ics&utm_campaign=link-cut-2026#calendar-link-ends
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -10,34 +10,348 @@ X-WR-CALDESC:Every scheduled US macro-indicator release that moves markets:
  S/BEA convention in US Eastern Time (08:30 ET for CPI/NFP/GDP/PCE/retail\,
   09:15 ET for industrial production). Release dates from bls.gov\, bea.gov
  \, federalreserve.gov\, and census.gov.
-REFRESH-INTERVAL;VALUE=DURATION:PT1800S
-X-PUBLISHED-TTL:PT1800S
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:campaign-link-cut-notice-2026@smartcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SEQUENCE:3
-SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Cale
- ndars app
-DESCRIPTION:This calendar’s subscription link stops updating after Decemb
- er 31\, 2026. The calendar itself continues for free in the Smart Calendar
- s app.\n\nDer Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 ni
- cht mehr aktualisiert. Der Kalender selbst läuft kostenlos in der Smart C
- alendars App weiter.\n\nLe lien d’abonnement de ce calendrier ne sera pl
- us mis à jour après le 31 décembre 2026. Le calendrier lui-même contin
- ue gratuitement dans l’app Smart Calendars.\n\nhttps://www.smartcalendar
- s.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cu
- t-2026#calendar-link-ends
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270101@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
 URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
- ium=ics&utm_campaign=link-cut-2026#calendar-link-ends
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270102@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270103@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270104@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270105@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270106@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270107@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270108@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270109@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270110@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270111@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270112@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270113@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:898b81a5-477a-4798-9eab-d2341a4e3c12.moved-20270114@smartcalendars.ai
+DTSTAMP:20270101T164121Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.866382a86e4e5b5143152d9e96ede835@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SEQUENCE:13
@@ -49,7 +363,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.15cca2b4b7123b5c85521b728f989214@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SEQUENCE:11
@@ -59,176 +373,9 @@ DESCRIPTION;LANGUAGE=en:Day 1 of the December 8-9\, 2026 FOMC meeting. Sour
 CATEGORIES:Finance
 END:VEVENT
 BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f09fa2dd9b75fca10a6159acc8aea587@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SEQUENCE:13
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative January 26-27
- \, 2027 FOMC meeting. Each meeting date is tentative until confirmed at th
- e meeting immediately preceding it. Sources: https://www.federalreserve.go
- v/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsev
- ents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.46f5954b5fa48e5b40d6de5e187506f4@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-SEQUENCE:13
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative March 16-17\,
-  2027 FOMC meeting. Each meeting date is tentative until confirmed at the 
- meeting immediately preceding it. Sources: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newseven
- ts/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.aa4a243603a0e414a6842b09c2efe254@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20270428
-SEQUENCE:13
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative April 27-28\,
-  2027 FOMC meeting. Each meeting date is tentative until confirmed at the 
- meeting immediately preceding it. Sources: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newseven
- ts/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.53140cedd0985db2babde7ae8daaaef6@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative June 8-9\, 20
- 27 FOMC meeting. Each meeting date is tentative until confirmed at the mee
- ting immediately preceding it. Sources: https://www.federalreserve.gov/mon
- etarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents/
- pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.1ee2baffa16ed28d58586d526faf70bb@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20270727
-DTEND;VALUE=DATE:20270728
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative July 27-28\, 
- 2027 FOMC meeting. Each meeting date is tentative until confirmed at the m
- eeting immediately preceding it. Sources: https://www.federalreserve.gov/m
- onetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevent
- s/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.b1dcb5596a88c5169a481299cc23a14e@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative September 14-
- 15\, 2027 FOMC meeting. Each meeting date is tentative until confirmed at 
- the meeting immediately preceding it. Sources: https://www.federalreserve.
- gov/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/news
- events/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.c7e20c79444dd676becb6312498e317d@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271027
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative October 26-27
- \, 2027 FOMC Monetary Policy Strategy Meeting\, dedicated to discussion of
-  broad monetary policy strategy issues with no policy decision announced a
- s usual on Day 2. Each meeting date is tentative until confirmed at the me
- eting immediately preceding it. Sources: https://www.federalreserve.gov/mo
- netarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents
- /pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.dc5c9632d7c947656e4fec02ca979e9b@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20271116
-DTEND;VALUE=DATE:20271117
-SEQUENCE:1
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative November 16-1
- 7\, 2027 FOMC meeting. Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it. Sources: https://www.federalreserve.g
- ov/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newse
- vents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f0fac1d57e753edec342cb2fb6a9babe@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART;VALUE=DATE:20280125
-DTEND;VALUE=DATE:20280126
-SEQUENCE:7
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative January 25-26
- \, 2028 FOMC meeting. Each meeting date is tentative until confirmed at th
- e meeting immediately preceding it. Sources: https://www.federalreserve.go
- v/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsev
- ents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.c3199d5f0c33a9fe98be455dc179c511@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20260904T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:NFP Jobs Report — August 2026
-DESCRIPTION;LANGUAGE=en:Employment Situation for August 2026.\n\nSource: ht
- tps://www.bls.gov/schedule/2026/home.htm
-URL:https://www.bls.gov/schedule/2026/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
 UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.7f5b5a65d670acf994c9834c377c03cd@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20260910T123000Z
 SEQUENCE:6
 SUMMARY;LANGUAGE=en:PPI Release — August 2026 Data
@@ -240,7 +387,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.9cc035cb444346112b417c7a7fe979a8@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20260911T123000Z
 SEQUENCE:10
 SUMMARY;LANGUAGE=en:CPI Release — August 2026
@@ -251,14 +398,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435264-470017@smartcalendars.ai
-X-WR-ALARMUID:1798786435264-470017@smartcalendars.ai
+UID:1798821681768-832544@smartcalendars.ai
+X-WR-ALARMUID:1798821681768-832544@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2dcc6f83-268b-427f-8839-477717113ebd.fa5144c2b9ee5b1b1bfadd42bd2fd1c8@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20260930T123000Z
 SEQUENCE:10
 SUMMARY;LANGUAGE=en:Personal Income and Outlays\, August 2026
@@ -269,14 +416,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435265-834367@smartcalendars.ai
-X-WR-ALARMUID:1798786435265-834367@smartcalendars.ai
+UID:1798821681768-278882@smartcalendars.ai
+X-WR-ALARMUID:1798821681768-278882@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.2913f6e99e67fae0f3b4943fe8b7110c@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20260930T123000Z
 SEQUENCE:0
 SUMMARY;LANGUAGE=en:GDP (Third Estimate)\, Industries\, Corporate Profits\,
@@ -288,7 +435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.8917b848f8325efdb7622591d3b5c8ab@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20260930T123000Z
 SEQUENCE:2
 SUMMARY;LANGUAGE=en:GDP Third Estimate — Q2 2026
@@ -298,28 +445,9 @@ DESCRIPTION;LANGUAGE=en:ICS: 12:30Z\; combined publication also includes In
 CATEGORIES:Finance
 END:VEVENT
 BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.4c5c607fa434df92e3797ce5d7b0c647@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20261002T123000Z
-SEQUENCE:10
-SUMMARY;LANGUAGE=en:NFP Jobs Report — September 2026
-DESCRIPTION;LANGUAGE=en:Employment Situation for September 2026.\n\nSource:
-  https://www.bls.gov/schedule/2026/home.htm
-URL:https://www.bls.gov/schedule/2026/home.htm
-CATEGORIES:Finance
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT15M
-UID:1798786435265-904690@smartcalendars.ai
-X-WR-ALARMUID:1798786435265-904690@smartcalendars.ai
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.02205316f4bc80cf6068f0ba3ba6d794@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261007T180000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:FOMC Minutes Release
@@ -331,7 +459,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.dc265b8ae3d2ab234107a7a204d34a46@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261014T123000Z
 SEQUENCE:11
 SUMMARY;LANGUAGE=en:CPI Release — September 2026
@@ -342,14 +470,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435265-356709@smartcalendars.ai
-X-WR-ALARMUID:1798786435265-356709@smartcalendars.ai
+UID:1798821681768-130503@smartcalendars.ai
+X-WR-ALARMUID:1798821681768-130503@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.acc0c395dc7fda3e5ac779a9f9ead022@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261015T123000Z
 SEQUENCE:6
 SUMMARY;LANGUAGE=en:PPI Release — September 2026 Data
@@ -361,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.b3be34f6d7176abdd7e89768f76ef12b@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261015T123000Z
 SEQUENCE:13
 SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — September 2026 Data
@@ -373,14 +501,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435266-388034@smartcalendars.ai
-X-WR-ALARMUID:1798786435266-388034@smartcalendars.ai
+UID:1798821681768-33639@smartcalendars.ai
+X-WR-ALARMUID:1798821681768-33639@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.8b7aebccf634f788e74f13870c620432@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261016T131500Z
 SEQUENCE:4
 SUMMARY;LANGUAGE=en:Industrial Production (G.17) — October 2026
@@ -391,7 +519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.aea249720691de2b6e1b79f982e439ee@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261028T180000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:FOMC Rate Decision
@@ -403,7 +531,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2dcc6f83-268b-427f-8839-477717113ebd.8facfb5da3b26b66792453c92c0d9bbe@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261029T123000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:Personal Income and Outlays\, September 2026
@@ -414,14 +542,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435267-914670@smartcalendars.ai
-X-WR-ALARMUID:1798786435267-914670@smartcalendars.ai
+UID:1798821681768-937229@smartcalendars.ai
+X-WR-ALARMUID:1798821681768-937229@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.aa63299acd55e332d88350ad154aaa1a@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261029T123000Z
 SEQUENCE:3
 SUMMARY;LANGUAGE=en:GDP (Advance Estimate)\, 3rd Quarter 2026
@@ -431,19 +559,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f8acdd82-5fe2-4362-96e9-4d8148031662.7e28caebb97b8d61ee8e4ecd2d69136a@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261106T133000Z
-SEQUENCE:4
-SUMMARY;LANGUAGE=en:NFP Jobs Report — October 2026
-DESCRIPTION;LANGUAGE=en:Employment Situation for October 2026.\n\nSource: h
- ttps://www.bls.gov/schedule/2026/home.htm
+SEQUENCE:5
+SUMMARY;LANGUAGE=en:NFP Jobs Report — October 2026 Data
+DESCRIPTION;LANGUAGE=en:Employment Situation for October 2026. Published at
+  08:30 AM Eastern Time.\n\nSource: https://www.bls.gov/schedule/2026/home.
+ htm
 URL:https://www.bls.gov/schedule/2026/home.htm
 CATEGORIES:Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.ed26ea624989be312afe784137240d84@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261110T133000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:CPI Release — October 2026
@@ -454,14 +583,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435267-593179@smartcalendars.ai
-X-WR-ALARMUID:1798786435267-593179@smartcalendars.ai
+UID:1798821681769-900122@smartcalendars.ai
+X-WR-ALARMUID:1798821681769-900122@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.90fe509565cc493e13ee116eb546e477@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261113T133000Z
 SEQUENCE:6
 SUMMARY;LANGUAGE=en:PPI Release — October 2026 Data
@@ -473,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.56916f6e717041399ff0f879717f8bd0@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261117T133000Z
 SEQUENCE:14
 SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — October 2026 Data
@@ -485,14 +614,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435267-673385@smartcalendars.ai
-X-WR-ALARMUID:1798786435267-673385@smartcalendars.ai
+UID:1798821681769-677044@smartcalendars.ai
+X-WR-ALARMUID:1798821681769-677044@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.575314f586c3481a28a11ff091046346@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261117T141500Z
 SEQUENCE:5
 SUMMARY;LANGUAGE=en:Industrial Production (G.17) — November 2026
@@ -503,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.c4c89e8f5747ae704f12b28aecde24bc@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261118T190000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:FOMC Minutes Release
@@ -515,7 +644,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.3b4fd53459d1f666c3d566fd99587d12@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261124T170000Z
 SEQUENCE:2
 SUMMARY;LANGUAGE=en:Industrial Production Annual Revision
@@ -526,7 +655,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2dcc6f83-268b-427f-8839-477717113ebd.c94a32b9dad289d1d78e5889a791764c@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261125T133000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:Personal Income and Outlays\, October 2026
@@ -537,14 +666,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435268-489196@smartcalendars.ai
-X-WR-ALARMUID:1798786435268-489196@smartcalendars.ai
+UID:1798821681769-650879@smartcalendars.ai
+X-WR-ALARMUID:1798821681769-650879@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.be011d6e700ea71244ee2e0f095bf22f@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261125T133000Z
 SEQUENCE:4
 SUMMARY;LANGUAGE=en:GDP (Second Estimate) and Corporate Profits\, 3rd Quart
@@ -555,19 +684,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f8acdd82-5fe2-4362-96e9-4d8148031662.5993ad373598d79a0f5dbefb60d305af@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261204T133000Z
-SEQUENCE:4
-SUMMARY;LANGUAGE=en:NFP Jobs Report — November 2026
-DESCRIPTION;LANGUAGE=en:Employment Situation for November 2026.\n\nSource: 
- https://www.bls.gov/schedule/2026/home.htm
+SEQUENCE:5
+SUMMARY;LANGUAGE=en:NFP Jobs Report — November 2026 Data
+DESCRIPTION;LANGUAGE=en:Employment Situation for November 2026. Published a
+ t 08:30 AM Eastern Time.\n\nSource: https://www.bls.gov/schedule/2026/home
+ .htm
 URL:https://www.bls.gov/schedule/2026/home.htm
 CATEGORIES:Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.d816f84fb3887e682312ca7e486f55d9@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261209T190000Z
 SEQUENCE:8
 SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
@@ -579,7 +709,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.ed5335d389f5661bdc69d45bbc36fc67@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261210T133000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:CPI Release — November 2026
@@ -590,14 +720,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435268-301673@smartcalendars.ai
-X-WR-ALARMUID:1798786435268-301673@smartcalendars.ai
+UID:1798821681769-314196@smartcalendars.ai
+X-WR-ALARMUID:1798821681769-314196@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.b4fb1ef8b6241e6f66d7c00a386b295b@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261215T133000Z
 SEQUENCE:6
 SUMMARY;LANGUAGE=en:PPI Release — November 2026 Data
@@ -609,7 +739,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.ffb853fcf109b53737472f73a77176c0@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261216T133000Z
 SEQUENCE:14
 SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — November 2026 Data
@@ -621,14 +751,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435268-593850@smartcalendars.ai
-X-WR-ALARMUID:1798786435268-593850@smartcalendars.ai
+UID:1798821681769-179345@smartcalendars.ai
+X-WR-ALARMUID:1798821681769-179345@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.7ec38e830e75d10a97015c4570970348@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261216T141500Z
 SEQUENCE:5
 SUMMARY;LANGUAGE=en:Industrial Production (G.17) — December 2026
@@ -639,7 +769,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2dcc6f83-268b-427f-8839-477717113ebd.3ba65f5b57b152ed4b7d9ac46ddc95be@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261223T133000Z
 SEQUENCE:11
 SUMMARY;LANGUAGE=en:Personal Income and Outlays\, November 2026
@@ -650,14 +780,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798786435268-814501@smartcalendars.ai
-X-WR-ALARMUID:1798786435268-814501@smartcalendars.ai
+UID:1798821681770-891940@smartcalendars.ai
+X-WR-ALARMUID:1798821681770-891940@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.82ff76fb1f266e1024b9c890cd712031@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261223T133000Z
 SEQUENCE:4
 SUMMARY;LANGUAGE=en:GDP (Third Estimate)\, Industries\, Corporate Profits\,
@@ -668,7 +798,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.69b5bd98a83827642919631f7881f32c@s
  martcalendars.ai
-DTSTAMP:20270101T065355Z
+DTSTAMP:20270101T164121Z
 DTSTART:20261230T190000Z
 SEQUENCE:11
 SUMMARY;LANGUAGE=en:FOMC Minutes Release
@@ -676,1229 +806,6 @@ DESCRIPTION;LANGUAGE=en:21 days after Day 2 on 2026-12-09\nMinutes for the
  December 8-9\, 2026 FOMC meeting\, released three weeks after the policy d
  ecision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalenda
  rs.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.02e5a6a6c56364bc54864bb7bb40b4cd@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270108T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — December 2026
-DESCRIPTION;LANGUAGE=en:Employment Situation for December 2026.\n\nSource: 
- https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.95bafa46800ed912fe8703f33549991a@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270113T133000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — December 2026
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.7a33652156b0c14f85ea123a7f05db52@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270114T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — December 2026 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for December 2026.\n\nSource: 
- https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.d3243d0a71e95fa3f1563c1ea875cad6@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270115T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — December 2026 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for December 2026 data. Release time: 08:30 AM Eastern T
- ime. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.d154c830292b3644f7bb26516c800005@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270115T141500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — January 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.fb4aae61d988a411506e7c8cab814457@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270127T190000Z
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive January 26-27\, 2027 FOMC meeting. Each meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.b419a9ccfd2e81103f1cfde26d0452ae@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270128T133000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, December 2026
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, December 2026\nwww.be
- a.gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.9569c23fec98c87505ddb4f5b3c9c1d1@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270128T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Advance Estimate)\, 4th Quarter and Year 2026
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.04d53808b7fd8330f1cff26c964a2433@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270205T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — January 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for January 2027.\n\nSource: h
- ttps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.264267c0e0bc4ca26592217ccbdd193c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270211T133000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — January 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.a43ec39b2dcc9f2c2d18a19ce0dbb553@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270212T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — January 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for January 2027.\n\nSource: h
- ttps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.b993be76ec3704969bf0e64766d89f18@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270217T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — January 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for January 2027 data. Release time: 08:30 AM Eastern Ti
- me. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.a32687846388b9c19ded49d4889e988c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270217T141500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — February 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.468d870554e84df51df100e7fb0baf84@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270217T190000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-01-27\nM
- inutes for the tentative January 26-27\, 2027 FOMC meeting\, released thre
- e weeks after the policy decision. The base meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.6d775c0ef541b5e9b8d621dd71e53b40@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270225T133000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, January 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, January 2027\nwww.bea
- .gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.add760b8712c810381b4bb11b7dc5ad1@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270225T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Second Estimate)\, 4th Quarter and Year 2026
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.0e9b4b2f2dddbd9a5643ecf39491196d@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270305T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — February 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for February 2027.\n\nSource: 
- https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.a376a206cd5829e566eaad0ec5ff2038@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270310T133000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — February 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.c1d152e2d9b4eb68e5d7607b1cc3b50c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270312T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — February 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for February 2027.\n\nSource: 
- https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.849682b38727574b048a3a6fe3eacfcb@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270315T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — March 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.1abbb6fd0db5c2ccdec73a55f90385f6@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270316T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — February 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for February 2027 data. Release time: 08:30 AM Eastern T
- ime. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.47c598e624c61443a150631cb29ca95a@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270317T180000Z
-SEQUENCE:8
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive March 16-17\, 2027 FOMC meeting\, associated with a Summary of Economi
- c Projections. Each meeting date is tentative until confirmed at the meeti
- ng immediately preceding it. Sources: https://www.federalreserve.gov/monet
- arypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents/pr
- essreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.00d8c22eb72fd2637864550bb65c8513@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270331T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, February 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, February 2027\nwww.be
- a.gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.06df73df537522c8d2328ddf0907fb63@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270331T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Third Estimate)\, Industries\, Corporate Profits\,
-  State GDP\, and State Personal Income\, 4th Quarter and Year 2026
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.005c3e36fb79040d16d596b6e38616b2@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270402T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — March 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for March 2027.\n\nSource: htt
- ps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.7b4f759c79f4008cded3d4a752f9d23a@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270407T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-03-17\nM
- inutes for the tentative March 16-17\, 2027 FOMC meeting\, released three 
- weeks after the policy decision. The base meeting date is tentative until 
- confirmed at the meeting immediately preceding it. Sources: https://www.fe
- deralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalres
- erve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.f6be62785aa6596d0c863a4d492741f5@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270413T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — March 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.8d54e9dff0676f184641b288c28b1252@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270414T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — March 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for March 2027.\n\nSource: htt
- ps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.7969ac6d7f7e069e5e8b4fdfd3cd832b@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270415T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — April 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.6dfb1ff547fea5528d9fa1e830eb150f@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270416T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — March 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for March 2027 data. Release time: 08:30 AM Eastern Time
- . Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.03833ec1b6a76c469e322e4eff83acd4@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270428T180000Z
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive April 27-28\, 2027 FOMC meeting. Each meeting date is tentative until 
- confirmed at the meeting immediately preceding it. Sources: https://www.fe
- deralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalres
- erve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.7964ac56ac0630db8200e35c91bb5b59@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270429T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, March 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, March 2027\nwww.bea.g
- ov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.2eee84e175b9c70eeceb5a7fc32fe29c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270429T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Advance Estimate)\, 1st Quarter 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.0f0cd1cf0249eac9d9df7e73c576e366@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270507T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — April 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for April 2027.\n\nSource: htt
- ps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.d54f959509739e42e6556028ed1d3dcb@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270512T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — April 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.7776fe2d7d236aae374442836d2e6c60@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270513T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — April 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for April 2027.\n\nSource: htt
- ps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.d12858c111b96e9f8e6724acd9dc3564@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270514T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — April 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for April 2027 data. Release time: 08:30 AM Eastern Time
- . Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.cc72afa00c283465064c790fd445d431@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270517T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — May 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.e25c08f5288bda5deed7593f49cfead0@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270519T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-04-28\nM
- inutes for the tentative April 27-28\, 2027 FOMC meeting\, released three 
- weeks after the policy decision. The base meeting date is tentative until 
- confirmed at the meeting immediately preceding it. Sources: https://www.fe
- deralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalres
- erve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.cd37d10872a47b93a6aa0829e4125495@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270527T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, April 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, April 2027\nwww.bea.g
- ov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.6187ae4841289c064a5c8445d6ddee02@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270527T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Second Estimate) and Corporate Profits\, 1st Quart
- er 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.13d88fdc782d6a524d5e81db7dd9a099@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270604T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — May 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for May 2027.\n\nSource: https
- ://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.4397d09ed4c12e6cc3b5292cb99e5269@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270609T180000Z
-SEQUENCE:8
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive June 8-9\, 2027 FOMC meeting\, associated with a Summary of Economic P
- rojections. Each meeting date is tentative until confirmed at the meeting 
- immediately preceding it. Sources: https://www.federalreserve.gov/monetary
- policy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents/press
- releases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.14ec8d961b029004009e7f7a2a9decdf@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270610T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — May 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.e2b0a50e7c15fe20599a97c9bca42ac8@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270611T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — May 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for May 2027.\n\nSource: https
- ://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.97b47e3d9b4661ad513e4a804d6bbc26@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270616T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — May 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for May 2027 data. Release time: 08:30 AM Eastern Time. 
- Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.f2e16af3f0fed53b5272643745b68781@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270616T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — June 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.5fcfba68764c63e47cbc654d3278797e@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270625T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, May 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, May 2027\nwww.bea.gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.d4b4bbdfc804d83eb73ed05447d1080e@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270625T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Third Estimate)\, Industries\, Corporate Profits\,
-  State GDP\, and State Personal Income\, 1st Quarter 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f738d872e3a44ba8f6565e3c1e0e00b7@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270630T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-06-09\nM
- inutes for the tentative June 8-9\, 2027 FOMC meeting\, released three wee
- ks after the policy decision. The base meeting date is tentative until con
- firmed at the meeting immediately preceding it. Sources: https://www.feder
- alreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalreserv
- e.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.55b748fedebea287b78121b5f5edfe1c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270702T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — June 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for June 2027.\n\nSource: http
- s://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.7539f46f129d939fb4149c74d5be3dc4@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270714T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — June 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.f7c73b0b75a3f649fa86b637386227b9@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270715T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — June 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for June 2027.\n\nSource: http
- s://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.408ea0f2b09e301235bbdb7b219b4d94@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270716T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — June 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for June 2027 data. Release time: 08:30 AM Eastern Time.
-  Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.7db90cbc4afbe012e2975dfde60cf007@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270716T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — July 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.b62f2dfc35052a5f8e51354505d27c03@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270728T180000Z
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive July 27-28\, 2027 FOMC meeting. Each meeting date is tentative until c
- onfirmed at the meeting immediately preceding it. Sources: https://www.fed
- eralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalrese
- rve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.b4acc47d92836a47ea6f6f411f73dd27@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270729T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, June 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, June 2027\nwww.bea.go
- v
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.0ce7c69f948832b7a716832f56bca8b3@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270729T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Advance Estimate)\, 2nd Quarter 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.affeb8fa7d82746b18905331c381085f@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270806T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — July 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for July 2027.\n\nSource: http
- s://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.4ce9df3395725c8781ebd5b4141a85c0@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270810T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — July 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for July 2027.\n\nSource: http
- s://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.44ec8e89b4ab7d7d1ff10918816e676c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270811T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — July 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.cacf142e3a18499358c88dde00a3fa7c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270816T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — July 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for July 2027 data. Release time: 08:30 AM Eastern Time.
-  Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.47a15af94343d88dc425ea94641b362e@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270817T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — August 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.a259fff3a2175f4dea4d72b6a563a48b@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270818T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-07-28\nM
- inutes for the tentative July 27-28\, 2027 FOMC meeting\, released three w
- eeks after the policy decision. The base meeting date is tentative until c
- onfirmed at the meeting immediately preceding it. Sources: https://www.fed
- eralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalrese
- rve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.ac67abe5cc1f91b84fe1adf29a217eec@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270825T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, July 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, July 2027\nwww.bea.go
- v
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.11f602d1fa3cc6705c42ab608fd41ac0@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270825T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Second Estimate) and Corporate Profits\, 2nd Quart
- er 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.153ecd59a1e5d6188dc7755fd97d2e7e@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270903T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — August 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for August 2027.\n\nSource: ht
- tps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.91e01722f7fb21959d74e50ec13d2780@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270910T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — August 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for August 2027.\n\nSource: ht
- tps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.c96665e2fcf4dbe49d06483814d7a46b@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270914T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:CPI Release — August 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f48239c74bf9655cbff240bb6c90cdfa@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270915T180000Z
-SEQUENCE:8
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive September 14-15\, 2027 FOMC meeting\, associated with a Summary of Eco
- nomic Projections. Each meeting date is tentative until confirmed at the m
- eeting immediately preceding it. Sources: https://www.federalreserve.gov/m
- onetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevent
- s/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.e76cc05cf9dcb45e921b359ece0b369d@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270916T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — August 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for August 2027 data. Release time: 08:30 AM Eastern Tim
- e. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.55a71fdbf7f5b9e64b6cf0dbb0fc6768@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270916T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — September 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.29ce89fe147afc3577141e317e19821f@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270930T123000Z
-SEQUENCE:3
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, August 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, August 2027\nwww.bea.
- gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.f7ec00dcb0372bcb09dbf6476e7cd139@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20270930T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Third Estimate)\, Industries\, Corporate Profits\,
-  State GDP\, and State Personal Income\, 2nd Quarter 2027\; State Consumer
-  Spending\, 2026
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f9819eaf37d072ee633e34d0e1c6abf8@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271006T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-09-15\nM
- inutes for the tentative September 14-15\, 2027 FOMC meeting\, released th
- ree weeks after the policy decision. The base meeting date is tentative un
- til confirmed at the meeting immediately preceding it. Sources: https://ww
- w.federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federa
- lreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.4ed66286b0b3e6fb1dec4fc6f7be1d6b@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271008T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — September 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for September 2027.\n\nSource:
-  https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.c2835bc358bec76032f85a8043efe45f@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271014T123000Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:CPI Release — September 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.8b4f13170f7cca7b200e09d5de47714b@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271015T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — September 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for September 2027.\n\nSource:
-  https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.69e4a898afd3dfbacad1620a047ad5d6@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271015T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — September 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for September 2027 data. Release time: 08:30 AM Eastern 
- Time. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.9f3a366e0addd463a16af39bfdf1b3e7@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271018T131500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — October 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.41d4a6999fe1f096b27e2c2340ad1b5a@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271028T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, September 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, September 2027\nwww.b
- ea.gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.c8ae477defd52d90d8a55d230317c809@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271028T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Advance Estimate)\, 3rd Quarter 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.f669105397e63e121da794dae7d3eb55@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271105T123000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — October 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for October 2027.\n\nSource: h
- ttps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.487c96c0ef6d563b4a0e2c36be751c09@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271110T133000Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:CPI Release — October 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.7a14d2bedb8c1b6df3d82e013d0f2b91@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271112T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — October 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for October 2027.\n\nSource: h
- ttps://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.d425e0544cc8bee4f2a8478142d38aaf@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271116T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — October 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for October 2027 data. Release time: 08:30 AM Eastern Ti
- me. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.acfd4ab064351307d2dec4349b22c4ef@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271117T141500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — November 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.5a5dbe3c90f8928eac0bbdbd437b995c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271117T190000Z
-SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive November 16-17\, 2027 FOMC meeting\, associated with a Summary of Econ
- omic Projections. Each meeting date is tentative until confirmed at the me
- eting immediately preceding it. Sources: https://www.federalreserve.gov/mo
- netarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents
- /pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.2e7f2449d61aa89af3e5f1df7ce20840@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271124T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, October 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, October 2027\nwww.bea
- .gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.df34eda59e17d32a50fcd25a36734bb3@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271124T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Second Estimate) and Corporate Profits\, 3rd Quart
- er 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f8acdd82-5fe2-4362-96e9-4d8148031662.e593d66c9c4e33f50dc5f6abc0614503@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271203T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:NFP Jobs Report — November 2027
-DESCRIPTION;LANGUAGE=en:Employment Situation for November 2027.\n\nSource: 
- https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.cb81f35b9ac60c6c230d9f866a6285cb@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271208T190000Z
-SEQUENCE:1
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-11-17\nM
- inutes for the tentative November 16-17\, 2027 FOMC meeting\, released thr
- ee weeks after the policy decision. The base meeting date is tentative unt
- il confirmed at the meeting immediately preceding it. Sources: https://www
- .federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federal
- reserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:867eb87a-a0b1-4143-9d3c-015ce8200c2f.14575f53f1e084ec004cab8f11034773@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271210T133000Z
-SEQUENCE:1
-SUMMARY;LANGUAGE=en:CPI Release — November 2027
-DESCRIPTION;LANGUAGE=en:Source: https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:35c36a32-a05e-4241-a8c2-1839cd1f9a1b.47825bca0d77ce4f87711e954acc7ff2@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271215T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:PPI Release — November 2027 Data
-DESCRIPTION;LANGUAGE=en:Producer Price Index for November 2027.\n\nSource: 
- https://www.bls.gov/schedule/2027/home.htm
-URL:https://www.bls.gov/schedule/2027/home.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:f2324fcb-8d41-4948-8219-4ff3d7383b7a.1edcc735811e5e4f95068789a83b55ce@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271215T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:US Retail Sales (Advance) — November 2027 Data
-DESCRIPTION;LANGUAGE=en:US Advance Monthly Sales for Retail and Food Servic
- es (MARTS) report for November 2027 data. Release time: 08:30 AM Eastern T
- ime. Source: https://www.census.gov/retail/release_schedule.html
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e03cc405-ddea-4d10-8f62-df28cf7936ac.e951beb1a104bf0eedb96fb03397f8e3@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271216T141500Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Industrial Production (G.17) — December 2027
-DESCRIPTION;LANGUAGE=en:US Industrial Production and Capacity Utilization (
- G.17) release.
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:2dcc6f83-268b-427f-8839-477717113ebd.b0c9bfca67816a6de71e8bcc1b088c16@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271222T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:Personal Income and Outlays\, November 2027
-DESCRIPTION;LANGUAGE=en:Personal Income and Outlays\, November 2027\nwww.be
- a.gov
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:98b2bf3a-5bab-4d0b-af7a-84007b823204.84442aa6f73f573dfc4713c695dbf275@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20271222T133000Z
-SEQUENCE:2
-SUMMARY;LANGUAGE=en:GDP (Third Estimate)\, Industries\, Corporate Profits\,
-  State GDP\, and State Personal Income\, 3rd Quarter 2027
-DESCRIPTION;LANGUAGE=en:www.bea.gov\n8:30 AM Eastern Time
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.90ef35fe537cc23884facfbf3d49204c@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20280126T190000Z
-SEQUENCE:7
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive January 25-26\, 2028 FOMC meeting. Each meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.9dce3b9757b0138d36c8fa67b00c27f0@s
- martcalendars.ai
-DTSTAMP:20270101T065355Z
-DTSTART:20280216T190000Z
-SEQUENCE:7
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2028-01-26\nM
- inutes for the tentative January 25-26\, 2028 FOMC meeting\, released thre
- e weeks after the policy decision. The base meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
 CATEGORIES:Finance
 END:VEVENT
 END:VCALENDAR

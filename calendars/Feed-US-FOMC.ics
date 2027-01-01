@@ -8,15 +8,349 @@ X-WR-CALDESC:Every Federal Open Market Committee (FOMC) meeting cycle\, wit
  h Meeting Day 1 as an all-day entry\, the Day 2 rate decision at 14:00 ET\
  , and the minutes release three weeks later at 14:00 ET. SEP meetings are 
  marked on the rate-decision event rather than split into separate entries.
-  Schedule from federalreserve.gov.\n\nProvided sources list FOMC meetings 
- only through January 2028\; the February-December 2028 schedule within the
-  requested window is not published in the sources.
-REFRESH-INTERVAL;VALUE=DURATION:PT18366S
-X-PUBLISHED-TTL:PT18366S
+  Schedule from federalreserve.gov.
+REFRESH-INTERVAL;VALUE=DURATION:PT24H
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270101@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270102@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270103@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270104@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270105@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270106@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270107@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270108@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270109@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270110@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270111@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270112@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270113@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.moved-20270114@smartcalendars.ai
+DTSTAMP:20270101T164120Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.866382a86e4e5b5143152d9e96ede835@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SEQUENCE:13
@@ -28,7 +362,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.15cca2b4b7123b5c85521b728f989214@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SEQUENCE:11
@@ -38,164 +372,9 @@ DESCRIPTION;LANGUAGE=en:Day 1 of the December 8-9\, 2026 FOMC meeting. Sour
 CATEGORIES:Finance
 END:VEVENT
 BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f09fa2dd9b75fca10a6159acc8aea587@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SEQUENCE:13
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative January 26-27
- \, 2027 FOMC meeting. Each meeting date is tentative until confirmed at th
- e meeting immediately preceding it. Sources: https://www.federalreserve.go
- v/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsev
- ents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.46f5954b5fa48e5b40d6de5e187506f4@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-SEQUENCE:13
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative March 16-17\,
-  2027 FOMC meeting. Each meeting date is tentative until confirmed at the 
- meeting immediately preceding it. Sources: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newseven
- ts/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.aa4a243603a0e414a6842b09c2efe254@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20270427
-DTEND;VALUE=DATE:20270428
-SEQUENCE:13
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative April 27-28\,
-  2027 FOMC meeting. Each meeting date is tentative until confirmed at the 
- meeting immediately preceding it. Sources: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newseven
- ts/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.53140cedd0985db2babde7ae8daaaef6@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20270608
-DTEND;VALUE=DATE:20270609
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative June 8-9\, 20
- 27 FOMC meeting. Each meeting date is tentative until confirmed at the mee
- ting immediately preceding it. Sources: https://www.federalreserve.gov/mon
- etarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents/
- pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.1ee2baffa16ed28d58586d526faf70bb@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20270727
-DTEND;VALUE=DATE:20270728
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative July 27-28\, 
- 2027 FOMC meeting. Each meeting date is tentative until confirmed at the m
- eeting immediately preceding it. Sources: https://www.federalreserve.gov/m
- onetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevent
- s/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.b1dcb5596a88c5169a481299cc23a14e@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative September 14-
- 15\, 2027 FOMC meeting. Each meeting date is tentative until confirmed at 
- the meeting immediately preceding it. Sources: https://www.federalreserve.
- gov/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/news
- events/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.c7e20c79444dd676becb6312498e317d@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271027
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative October 26-27
- \, 2027 FOMC Monetary Policy Strategy Meeting\, dedicated to discussion of
-  broad monetary policy strategy issues with no policy decision announced a
- s usual on Day 2. Each meeting date is tentative until confirmed at the me
- eting immediately preceding it. Sources: https://www.federalreserve.gov/mo
- netarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents
- /pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.dc5c9632d7c947656e4fec02ca979e9b@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20271116
-DTEND;VALUE=DATE:20271117
-SEQUENCE:1
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative November 16-1
- 7\, 2027 FOMC meeting. Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it. Sources: https://www.federalreserve.g
- ov/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newse
- vents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f0fac1d57e753edec342cb2fb6a9babe@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20280125
-DTEND;VALUE=DATE:20280126
-SEQUENCE:7
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Meeting Day 1
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nDay 1 of the tentative January 25-26
- \, 2028 FOMC meeting. Each meeting date is tentative until confirmed at th
- e meeting immediately preceding it. Sources: https://www.federalreserve.go
- v/monetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsev
- ents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.02205316f4bc80cf6068f0ba3ba6d794@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART:20261007T180000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:FOMC Minutes Release
@@ -207,7 +386,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.aea249720691de2b6e1b79f982e439ee@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART:20261028T180000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:FOMC Rate Decision
@@ -219,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.c4c89e8f5747ae704f12b28aecde24bc@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART:20261118T190000Z
 SEQUENCE:12
 SUMMARY;LANGUAGE=en:FOMC Minutes Release
@@ -231,7 +410,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.d816f84fb3887e682312ca7e486f55d9@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART:20261209T190000Z
 SEQUENCE:8
 SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
@@ -243,7 +422,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.69b5bd98a83827642919631f7881f32c@s
  martcalendars.ai
-DTSTAMP:20261223T220829Z
+DTSTAMP:20270101T164120Z
 DTSTART:20261230T190000Z
 SEQUENCE:11
 SUMMARY;LANGUAGE=en:FOMC Minutes Release
@@ -252,295 +431,5 @@ DESCRIPTION;LANGUAGE=en:21 days after Day 2 on 2026-12-09\nMinutes for the
  ecision. Source: https://www.federalreserve.gov/monetarypolicy/fomccalenda
  rs.htm
 CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.fb4aae61d988a411506e7c8cab814457@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270127T190000Z
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive January 26-27\, 2027 FOMC meeting. Each meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.468d870554e84df51df100e7fb0baf84@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270217T190000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-01-27\nM
- inutes for the tentative January 26-27\, 2027 FOMC meeting\, released thre
- e weeks after the policy decision. The base meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.47c598e624c61443a150631cb29ca95a@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270317T180000Z
-SEQUENCE:8
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive March 16-17\, 2027 FOMC meeting\, associated with a Summary of Economi
- c Projections. Each meeting date is tentative until confirmed at the meeti
- ng immediately preceding it. Sources: https://www.federalreserve.gov/monet
- arypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents/pr
- essreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.7b4f759c79f4008cded3d4a752f9d23a@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270407T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-03-17\nM
- inutes for the tentative March 16-17\, 2027 FOMC meeting\, released three 
- weeks after the policy decision. The base meeting date is tentative until 
- confirmed at the meeting immediately preceding it. Sources: https://www.fe
- deralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalres
- erve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.03833ec1b6a76c469e322e4eff83acd4@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270428T180000Z
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive April 27-28\, 2027 FOMC meeting. Each meeting date is tentative until 
- confirmed at the meeting immediately preceding it. Sources: https://www.fe
- deralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalres
- erve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.e25c08f5288bda5deed7593f49cfead0@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270519T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-04-28\nM
- inutes for the tentative April 27-28\, 2027 FOMC meeting\, released three 
- weeks after the policy decision. The base meeting date is tentative until 
- confirmed at the meeting immediately preceding it. Sources: https://www.fe
- deralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalres
- erve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.4397d09ed4c12e6cc3b5292cb99e5269@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270609T180000Z
-SEQUENCE:8
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive June 8-9\, 2027 FOMC meeting\, associated with a Summary of Economic P
- rojections. Each meeting date is tentative until confirmed at the meeting 
- immediately preceding it. Sources: https://www.federalreserve.gov/monetary
- policy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents/press
- releases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f738d872e3a44ba8f6565e3c1e0e00b7@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270630T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-06-09\nM
- inutes for the tentative June 8-9\, 2027 FOMC meeting\, released three wee
- ks after the policy decision. The base meeting date is tentative until con
- firmed at the meeting immediately preceding it. Sources: https://www.feder
- alreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalreserv
- e.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.b62f2dfc35052a5f8e51354505d27c03@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270728T180000Z
-SEQUENCE:11
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive July 27-28\, 2027 FOMC meeting. Each meeting date is tentative until c
- onfirmed at the meeting immediately preceding it. Sources: https://www.fed
- eralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalrese
- rve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.a259fff3a2175f4dea4d72b6a563a48b@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270818T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-07-28\nM
- inutes for the tentative July 27-28\, 2027 FOMC meeting\, released three w
- eeks after the policy decision. The base meeting date is tentative until c
- onfirmed at the meeting immediately preceding it. Sources: https://www.fed
- eralreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalrese
- rve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f48239c74bf9655cbff240bb6c90cdfa@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20270915T180000Z
-SEQUENCE:8
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive September 14-15\, 2027 FOMC meeting\, associated with a Summary of Eco
- nomic Projections. Each meeting date is tentative until confirmed at the m
- eeting immediately preceding it. Sources: https://www.federalreserve.gov/m
- onetarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevent
- s/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.f9819eaf37d072ee633e34d0e1c6abf8@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20271006T180000Z
-SEQUENCE:12
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-09-15\nM
- inutes for the tentative September 14-15\, 2027 FOMC meeting\, released th
- ree weeks after the policy decision. The base meeting date is tentative un
- til confirmed at the meeting immediately preceding it. Sources: https://ww
- w.federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federa
- lreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.5a5dbe3c90f8928eac0bbdbd437b995c@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20271117T190000Z
-SEQUENCE:0
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision (SEP)
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive November 16-17\, 2027 FOMC meeting\, associated with a Summary of Econ
- omic Projections. Each meeting date is tentative until confirmed at the me
- eting immediately preceding it. Sources: https://www.federalreserve.gov/mo
- netarypolicy/fomccalendars.htm\; https://www.federalreserve.gov/newsevents
- /pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.cb81f35b9ac60c6c230d9f866a6285cb@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20271208T190000Z
-SEQUENCE:1
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2027-11-17\nM
- inutes for the tentative November 16-17\, 2027 FOMC meeting\, released thr
- ee weeks after the policy decision. The base meeting date is tentative unt
- il confirmed at the meeting immediately preceding it. Sources: https://www
- .federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federal
- reserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.90ef35fe537cc23884facfbf3d49204c@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20280126T190000Z
-SEQUENCE:7
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Rate Decision
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\nRate decision on Day 2 of the tentat
- ive January 25-26\, 2028 FOMC meeting. Each meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.9dce3b9757b0138d36c8fa67b00c27f0@s
- martcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART:20280216T190000Z
-SEQUENCE:7
-STATUS:TENTATIVE
-SUMMARY;LANGUAGE=en:FOMC Minutes Release
-DESCRIPTION;LANGUAGE=en:Each meeting date is tentative until confirmed at t
- he meeting immediately preceding it.\n21 days after Day 2 on 2028-01-26\nM
- inutes for the tentative January 25-26\, 2028 FOMC meeting\, released thre
- e weeks after the policy decision. The base meeting date is tentative unti
- l confirmed at the meeting immediately preceding it. Sources: https://www.
- federalreserve.gov/monetarypolicy/fomccalendars.htm\; https://www.federalr
- eserve.gov/newsevents/pressreleases/monetary20261112a.htm
-CATEGORIES:Finance
-END:VEVENT
-BEGIN:VEVENT
-UID:campaign-link-cut-notice-2026@smartcalendars.ai
-DTSTAMP:20261223T220829Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SEQUENCE:3
-SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Cale
- ndars app
-DESCRIPTION:This calendar’s subscription link stops updating after Decemb
- er 31\, 2026. The calendar itself continues for free in the Smart Calendar
- s app.\n\nDer Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 ni
- cht mehr aktualisiert. Der Kalender selbst läuft kostenlos in der Smart C
- alendars App weiter.\n\nLe lien d’abonnement de ce calendrier ne sera pl
- us mis à jour après le 31 décembre 2026. Le calendrier lui-même contin
- ue gratuitement dans l’app Smart Calendars.\n\nhttps://www.smartcalendar
- s.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cu
- t-2026#calendar-link-ends
-URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
- ium=ics&utm_campaign=link-cut-2026#calendar-link-ends
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
