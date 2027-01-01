@@ -10,8 +10,8 @@ X-WR-CALDESC:Every European Central Bank Governing Council monetary-policy
  f macroeconomic projections are published alongside decisions in March\, J
  une\, September\, and December.\n\nAdded 9 events after checking for missi
  ng events. Coverage may still be incomplete.
-REFRESH-INTERVAL;VALUE=DURATION:PT70522S
-X-PUBLISHED-TTL:PT70522S
+REFRESH-INTERVAL;VALUE=DURATION:PT18365S
+X-PUBLISHED-TTL:PT18365S
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.d27a9efbd87566a10f5e2ca6f8b1cdd9@s
  martcalendars.ai

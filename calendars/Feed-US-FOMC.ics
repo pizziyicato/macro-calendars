@@ -11,8 +11,8 @@ X-WR-CALDESC:Every Federal Open Market Committee (FOMC) meeting cycle\, wit
   Schedule from federalreserve.gov.\n\nProvided sources list FOMC meetings 
  only through January 2028\; the February-December 2028 schedule within the
   requested window is not published in the sources.
-REFRESH-INTERVAL;VALUE=DURATION:PT70523S
-X-PUBLISHED-TTL:PT70523S
+REFRESH-INTERVAL;VALUE=DURATION:PT18366S
+X-PUBLISHED-TTL:PT18366S
 BEGIN:VEVENT
 UID:e52ec3ea-6e8f-45ae-9925-91d6f5d25af6.866382a86e4e5b5143152d9e96ede835@s
  martcalendars.ai
