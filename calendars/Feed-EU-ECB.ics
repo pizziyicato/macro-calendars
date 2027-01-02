@@ -12,32 +12,8 @@ X-WR-CALDESC:Every European Central Bank Governing Council monetary-policy
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270101@smartcalendars.ai
-DTSTAMP:20270101T164121Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SEQUENCE:1
-SUMMARY:This calendar has moved: open it in the Smart Calendars app
-DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
- upcoming dates are no longer shown here. The calendar continues for free i
- n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
- k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
- den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
- Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
- \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
- s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
- ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
- uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
- endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
- nds
-URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
- ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270102@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SEQUENCE:1
@@ -61,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270103@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SEQUENCE:1
@@ -85,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270104@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SEQUENCE:1
@@ -109,7 +85,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270105@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SEQUENCE:1
@@ -133,7 +109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270106@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SEQUENCE:1
@@ -157,7 +133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270107@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SEQUENCE:1
@@ -181,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270108@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SEQUENCE:1
@@ -205,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270109@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SEQUENCE:1
@@ -229,7 +205,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270110@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SEQUENCE:1
@@ -253,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270111@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SEQUENCE:1
@@ -277,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270112@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SEQUENCE:1
@@ -301,7 +277,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270113@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SEQUENCE:1
@@ -325,7 +301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270114@smartcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SEQUENCE:1
@@ -348,9 +324,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.moved-20270115@smartcalendars.ai
+DTSTAMP:20270102T061315Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SEQUENCE:1
+SUMMARY:This calendar has moved: open it in the Smart Calendars app
+DESCRIPTION:This calendar’s subscription link is no longer updated\, and 
+ upcoming dates are no longer shown here. The calendar continues for free i
+ n the Smart Calendars app. To keep it\, open it in the app.\n\nDer Abo-Lin
+ k dieses Kalenders wird nicht mehr aktualisiert\, und kommende Termine wer
+ den hier nicht mehr angezeigt. Der Kalender läuft kostenlos in der Smart 
+ Calendars App weiter. Wer ihn behalten möchte\, öffnet ihn in der App.\n
+ \nLe lien d’abonnement de ce calendrier n’est plus mis à jour\, et le
+ s dates à venir ne s’affichent plus ici. Le calendrier continue gratuit
+ ement dans l’app Smart Calendars. Pour le conserver\, il suffit de l’o
+ uvrir dans l’app.\n\nhttps://www.smartcalendars.ai/en/faq?utm_source=cal
+ endar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-e
+ nds
+URL:https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_med
+ ium=ics&utm_campaign=feed_moved_notice#calendar-link-ends
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.d27a9efbd87566a10f5e2ca6f8b1cdd9@s
  martcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SEQUENCE:1
@@ -362,14 +362,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT9H
-UID:1798821681103-986057@smartcalendars.ai
-X-WR-ALARMUID:1798821681103-986057@smartcalendars.ai
+UID:1798870395359-876759@smartcalendars.ai
+X-WR-ALARMUID:1798870395359-876759@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.8915927b769ad90c7e0bcd4efad5f382@s
  martcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SEQUENCE:0
@@ -384,7 +384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.85968a246d6ccf6cd55fd1df7a63e1bb@s
  martcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART:20261126T123000Z
 SEQUENCE:0
 SUMMARY;LANGUAGE=en:Publication of the Account of the Governing Council Mon
@@ -398,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.12a47bc761c029dfdb46641cc6a8e051@s
  martcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART:20261217T131500Z
 SEQUENCE:0
 SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Meeting
@@ -412,7 +412,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.1c3dee18c12b771ad97a33a842f1c6d7@s
  martcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART:20261217T131500Z
 SEQUENCE:2
 SUMMARY;LANGUAGE=en:ECB Governing Council Monetary Policy Decision
@@ -424,14 +424,14 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798821681103-865927@smartcalendars.ai
-X-WR-ALARMUID:1798821681103-865927@smartcalendars.ai
+UID:1798870395360-916264@smartcalendars.ai
+X-WR-ALARMUID:1798870395360-916264@smartcalendars.ai
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4dad13-2f70-451c-b316-bd2ccd4d880b.f7d093dd6688c170652cbe0130237e9c@s
  martcalendars.ai
-DTSTAMP:20270101T164121Z
+DTSTAMP:20270102T061315Z
 DTSTART:20261217T134500Z
 SEQUENCE:1
 SUMMARY;LANGUAGE=en:ECB Governing Council Press Conference
@@ -442,8 +442,8 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:-PT15M
-UID:1798821681103-788847@smartcalendars.ai
-X-WR-ALARMUID:1798821681103-788847@smartcalendars.ai
+UID:1798870395360-981297@smartcalendars.ai
+X-WR-ALARMUID:1798870395360-981297@smartcalendars.ai
 END:VALARM
 END:VEVENT
 END:VCALENDAR
